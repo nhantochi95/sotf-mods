@@ -19,7 +19,11 @@ Free mods for *Sons Of The Forest* (RedLoader 0.8.6), with a small launcher that
 
 - Tested in the game in single player, on copies of saves.
 - **Not tested yet: co-op on two real PCs.** Everyone in a room should have the same mods and versions.
-- **There is no public download yet.** It will appear under [Releases](https://github.com/nhantochi95/sotf-mods/releases). Until then you can build from source.
+- Not tested yet: a long session with the Vietnamese translation, and a real YouTube link on the buildable TVs.
+
+### Download
+
+**[Download SotfMods.exe](https://github.com/nhantochi95/sotf-mods/releases/latest/download/SotfMods.exe)**, open it and press **Cài tất cả** (install all). Close the game first. The file is not code-signed, so Windows may show a warning.
 
 ### The launcher
 
@@ -33,7 +37,7 @@ You need Windows, the .NET SDK, PowerShell 7 and the game with RedLoader 0.8.6 s
 pwsh launcher/publish.ps1 -All -Pack
 ```
 
-The result is in `launcher/out/`. `SotfMods_goi.zip` holds the launcher together with all mods and works without a release.
+The result is in `launcher/out/`. `SotfMods_goi.zip` holds the launcher together with all mods for sharing directly.
 
 ### Credits
 
@@ -60,7 +64,11 @@ Bộ mod miễn phí cho *Sons Of The Forest* (RedLoader 0.8.6), kèm launcher n
 
 - Đã thử trong game khi chơi một mình, trên bản sao của save.
 - **Chưa thử chơi chung bằng hai máy thật.** Cả phòng nên cài cùng mod, cùng bản.
-- **Chưa có bản tải công khai.** Khi có sẽ nằm ở [Releases](https://github.com/nhantochi95/sotf-mods/releases). Trong lúc chờ có thể tự build.
+- Chưa thử: chơi lâu với bản Việt hóa, và phát link YouTube thật trên TV tự xây.
+
+### Tải về
+
+**[Tải SotfMods.exe](https://github.com/nhantochi95/sotf-mods/releases/latest/download/SotfMods.exe)**, mở lên rồi bấm **Cài tất cả**. Nhớ tắt game trước. File chưa có chữ ký số nên Windows có thể hiện cảnh báo.
 
 ### Launcher
 
@@ -74,7 +82,7 @@ Cần Windows, .NET SDK, PowerShell 7 và game đã chạy RedLoader 0.8.6 một
 pwsh launcher/publish.ps1 -All -Pack
 ```
 
-Kết quả nằm trong `launcher/out/`. `SotfMods_goi.zip` gồm launcher và tất cả mod, dùng được khi chưa có bản tải công khai.
+Kết quả nằm trong `launcher/out/`. `SotfMods_goi.zip` gồm launcher và tất cả mod, dùng để gửi trực tiếp.
 
 ### Cho người làm mod
 

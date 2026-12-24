@@ -32,10 +32,10 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 | `SotfHouseBlueprints` | `0.3.0` | **Đã thử chơi đơn (`suite_run2`):** kéo sàn/tầng có cầu thang tới `8×8` ô, gắn tab `F6` + phím `F11`. **Mới vá (chưa thử lại trong game):** sửa `_floor != floor` (IL2CPP wrapper) sang `GetInstanceID()`, lưu/khôi phục `InputState.StructureCrafting` quanh `PlaceStructureNode`, đổi `HashSet<Structure>` sang `Dictionary<int, Structure>`. **Chưa thử:** co-op 2 máy |
 | `SotfChristmas` | `0.3.0` | **Đã thử chơi đơn (`suite_run2` + test tay):** tuyết phủ, tuyết rơi, nhạc hộp nhạc/MP3, điều khiển trong `F6 → Giáng Sinh` (đã bỏ `F4`). Chỉ hình ảnh cục bộ, không đụng save |
 | `SotfVietHoa` | `0.1.0` | **Độc lập (không cần `SotfCore`), đã thử trong game (`phase35_run3` + test tay):** dịch đủ **1.658/1.658** chuỗi gốc trên 12 bảng (`validate-vi.js` 0 lỗi biến/thẻ), tự nạp phông `Segoe UI` Regular/Bold SDFAA vào 23 `TMP_FontAsset`, Pause Menu / HUD / sách blueprint / dấu `Ặ Ễ Ữ Ợ Đ` sắc nét 0 ô vuông, FPS 1080p khi tải cả 6 mod `avg=11,60 ms / p99=19,71 ms`. **Chưa thử:** chơi liên tục 30 phút các màn hội thoại/túi đồ/cài đặt & bật/tắt nóng trong RedLoader Mod Settings |
-| Launcher `SotfMods.exe` | `1.2.0` | Tự cập nhật chính nó và các mod đã cài khi mở (tắt được), hủy tải, tải tiếp, tự hồi phục khi bị tắt ngang, thư mục `goi` để cài không cần mạng, báo thiếu Visual C++, thông báo lỗi dễ hiểu. 35/35 unit test; đã cài thử vào thư mục game giả. **Repo công khai `nhantochi95/sotf-mods` đã tạo; chưa phát hành bản tải (Release)** |
+| Launcher `SotfMods.exe` | `1.2.0` | Tự cập nhật chính nó và các mod đã cài khi mở (tắt được), hủy tải, tải tiếp, tự hồi phục khi bị tắt ngang, thư mục `goi` để cài không cần mạng, báo thiếu Visual C++, thông báo lỗi dễ hiểu. 35/35 unit test; đã cài thử vào thư mục game giả. Đã phát hành ở `nhantochi95/sotf-mods` |
 
 ### Trạng thái `ready` trong `launcher/mods.json`
-- Cả 6 mod đang `ready: false`. `SotfCore` và `SotfChristmas` bật lại sau khi thử bản mới trong game; ba mod xây dựng chờ thêm co-op 2 máy; `SotfVietHoa` chờ chơi thử 30 phút.
+- Cả 6 mod `ready: true` từ 24/12/2026: anh đồng ý phát hành trước khi thử co-op 2 máy, với điều kiện ghi rõ "chưa thử". Mod mới vẫn theo luật ở AGENTS.md.
 
 ## 3. Việc tiếp theo (ưu tiên)
 1. **Phát một link YouTube thật trên TV blueprint** (mới thử file trong máy).
@@ -43,7 +43,6 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 3. **Chơi thử 30 phút với `SotfVietHoa` v0.1.0** qua túi đồ, hội thoại, cài đặt, lệnh Kelvin để rà câu dịch dài/tràn khung → đạt thì bật `ready: true`.
 4. **Hướng mở rộng tiếp theo (tùy anh chọn):**
    - Pack trang trí mới (dùng đúng đường ống Blender + `CustomBlueprintManager` của `SotfDecor`): **Tết Việt Nam** (mai, đào, đèn lồng đỏ, câu đối, pháo hoa) hoặc nội thất / máy hát / khung ảnh.
-   - Phát hành bản tải đầu tiên (`publish.ps1 -Publish`): chờ anh chốt, vì cả 6 mod còn `ready: false`.
    - *(Giai đoạn 4 — tường/cửa/mái & trạm nạp vật liệu tự động cho mod nhà: đang tạm hoãn theo ý anh.)*
 
 ## 4. Lệnh hay dùng
