@@ -125,7 +125,7 @@ Get-ChildItem $Out | ForEach-Object { Write-Host ("  {0}  {1:n0} KB" -f $_.Name,
 if (-not $Publish) { Write-Host 'Chua dang gi. Them -Publish de dang len mang.'; return }
 $notes = ($mods | ForEach-Object { "- $($_.name) v$($_.version)" }) -join "`n"
 # A draft becomes visible only when every file is there
-& gh release create $tag (Get-ChildItem $Out).FullName --repo $Repo --title $tag --notes $notes --draft
+& gh release create $tag (Get-ChildItem $Out).FullName --repo $Repo --title "SOTF Mods $(Get-Date -Format 'dd\/MM\/yyyy')" --notes $notes --draft
 if ($LASTEXITCODE -ne 0) { throw 'Dang that bai' }
 & gh release edit $tag --repo $Repo --draft=false --latest
 if ($LASTEXITCODE -ne 0) { throw 'Chua cong bo duoc ban nhap' }
