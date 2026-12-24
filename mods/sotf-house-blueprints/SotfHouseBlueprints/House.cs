@@ -95,7 +95,7 @@ public class House
         };
     }
 
-    static string ItemName(int id) => id switch { 78 => "khúc gỗ", 395 => "tấm ván", 406 => "khúc 1/4", 408 => "khúc 1/2", 409 => "khúc 3/4", _ => "món " + id };
+    internal static string ItemName(int id) => id switch { 78 => "khúc gỗ", 395 => "tấm ván", 406 => "khúc 1/4", 408 => "khúc 1/2", 409 => "khúc 3/4", _ => "món " + id };
 
     static List<StructureCraftingNodeIngredient> PrepareGhost(GameObject ghost)
     {

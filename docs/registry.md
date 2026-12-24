@@ -45,6 +45,7 @@ Dải 771000–773999 chia theo mod như trên. Trước khi dùng phải gọi 
 | F7 | TV: dán link và phát | Giữ (đăng ký qua `Core.Hotkey`, đổi được) |
 | F10 | Xóa TV | Giữ (đăng ký qua `Core.Hotkey`, bỏ khi TV thành blueprint ở GĐ 3) |
 | F11 | Nhà: thiết kế | Giữ (đăng ký qua `Core.Hotkey`, đổi được; hoặc bật từ `F6 → Nhà gỗ`) |
+| Chuột giữa | — | Nhà: đổi Kéo sàn / Lên tầng, chỉ khi công cụ `F11` đang bật (game không nhận nút này lúc đó) |
 
 Tránh F1 (danh sách mod của RedLoader). F8, F9, F10 đang được nhiều mod khác dùng.
 

@@ -8,17 +8,19 @@ namespace SotfHouseBlueprints;
 
 /// <summary>
 /// Runs when a storey is finished: links its posts and stairs to the logs they stand on, which the game does for logs
-/// placed by hand, and puts up blueprints of the game's own wall torches.
+/// placed by hand, and puts up blueprints of the game's own wall torches. Also finishes blueprints that have all their
+/// material but stay open, which was seen in co-op.
 /// </summary>
 public static class Finisher
 {
-    const int WallTorch = 53, PillarOnBeam = 5, BeamEndStands = 12, BeamEnd = 1;
+    const int WallTorch = 53, PillarOnBeam = 5, BeamEndStands = 12, BeamEnd = 1, StuckAfter = 4;
     const float TorchHeight = 1.7f, TorchReach = .48f;
 
     static readonly Dictionary<int, (StructureCraftingNode node, Part part, Vector3 pos, Quaternion rot)> Open = new();
+    static readonly Dictionary<int, int> Full = new(); // seconds a blueprint has had all its material
     static float _next;
 
-    public static void Clear() => Open.Clear();
+    public static void Clear() { Open.Clear(); Full.Clear(); }
 
     public static void Update()
     {
@@ -30,8 +32,28 @@ public static class Finisher
             Open.Remove(id);
             try { Finish(item.part, item.pos, item.rot); } catch (Exception e) { RLog.Error($"[SotfHouseBlueprints] {item.part.House.Name}: {e}"); }
         }
+        var stuck = new List<StructureCraftingNode>();
         foreach (var node in StructureCraftingSystem._instance._activeStructureNodes)
-            if (node && node._recipe && Part.Find(node._recipe._id) is { IsStorey: true } part) Open[node.GetInstanceID()] = (node, part, node.transform.position, node.transform.rotation);
+        {
+            if (!node || !node._recipe || Part.Find(node._recipe._id) is not { } part) continue;
+            var id = node.GetInstanceID();
+            if (part.IsStorey) Open[id] = (node, part, node.transform.position, node.transform.rotation);
+            if (Missing(node) != "") Full.Remove(id);
+            else if ((Full[id] = Full.GetValueOrDefault(id) + 1) == StuckAfter) stuck.Add(node); // tried once, outside the loop: it changes the list
+        }
+        foreach (var node in stuck)
+        {
+            RLog.Msg($"[SotfHouseBlueprints] {node._recipe.name} has all its material but stayed open, finishing it");
+            try { node.StructureCompleted(false); } catch (Exception e) { RLog.Error($"[SotfHouseBlueprints] {e}"); }
+        }
+    }
+
+    /// <summary>The material a blueprint still needs, empty when it has everything.</summary>
+    public static string Missing(StructureCraftingNode node)
+    {
+        var rest = new List<string>();
+        foreach (var link in node._craftingIngredientLinks) if (link.RemainingCount > 0) rest.Add($"{link.RemainingCount} {House.ItemName(link.Ingredient.ItemId)}");
+        return string.Join(", ", rest);
     }
 
     static void Finish(Part part, Vector3 pos, Quaternion rot)

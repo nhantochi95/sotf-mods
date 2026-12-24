@@ -47,8 +47,8 @@ public static class HouseUi
 
         root.Add(CoreUi.Section("CÁCH DÙNG NHANH"));
         root.Add(CoreUi.Card(188,
-            CoreUi.Label("1. Nhìn xuống đất, bấm chuột trái chọn góc thứ nhất, kéo tới góc đối diện (tối đa 8×8 ô) rồi bấm chuột trái để đặt bản vẽ sàn.", 13, Color.white, 42),
-            CoreUi.Label("2. Nhìn vào sàn đã xây xong (tối thiểu 3×2 ô) để tự khớp khung tầng trên có sẵn lỗ cầu thang; bấm chuột trái để đặt.", 13, Color.white, 42),
+            CoreUi.Label("1. <b>Kéo sàn:</b> nhìn xuống đất, chuột trái chọn góc thứ nhất, nhìn sang góc đối diện (tối đa 8×8 ô) rồi chuột trái để đặt.", 13, Color.white, 42),
+            CoreUi.Label("2. <b>Lên tầng:</b> bấm chuột giữa để đổi chế độ, nhìn vào hoặc đứng lên sàn đã xây xong (từ 3×2 ô), chuột trái để đặt.", 13, Color.white, 42),
             CoreUi.Label("3. Phím Q / R xoay góc trước khi chọn góc đầu. Chuột phải hủy góc đang kéo hoặc thoát công cụ.", 13, CoreUi.TextMuted, 34),
             CoreUi.Label("4. Dùng khối gỗ gốc của game nên khi xây xong, gỡ mod nhà vẫn giữ nguyên vẹn trong save.", 13, CoreUi.TextGood, 34)));
 

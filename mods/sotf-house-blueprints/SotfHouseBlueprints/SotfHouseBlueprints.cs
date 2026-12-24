@@ -10,7 +10,7 @@ namespace SotfHouseBlueprints;
 /// <summary>Entry point: registers blueprints on every world load, integrates F11 & house tab into SotfCore.</summary>
 public class SotfHouseBlueprintsMod : SonsMod, IOnUpdateReceiver
 {
-    public const string Version = "0.4.0";
+    public const string Version = "0.4.1";
 
     internal static CoreHotkeyHandle? DesignerHotkey { get; private set; }
 
