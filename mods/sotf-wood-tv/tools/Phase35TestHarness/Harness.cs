@@ -278,7 +278,7 @@ public sealed class HarnessMod : SonsMod, IOnUpdateReceiver
             yield return new WaitForSeconds(0.4f);
 
             string clip = Environment.GetEnvironmentVariable("P35_CLIP") ?? "";
-            if (File.Exists(clip))
+            if (clip.StartsWith("https://") || File.Exists(clip))
             {
                 foreach (var (name, pos, back, up) in new[] { ("cinema", cinemaPos, 3.6f, 2.1f), ("small", tvSmallPos, 2.2f, 0.35f), ("wall", wallTvPos, 2.4f, 0.1f) })
                 {
@@ -288,9 +288,14 @@ public sealed class HarnessMod : SonsMod, IOnUpdateReceiver
                     yield return LookAtStructure(pos, back, up);
                     bool started = SotfWoodTvMod.Instance.Play(clip, false);
                     float t0 = Time.realtimeSinceStartup;
-                    while (Time.realtimeSinceStartup - t0 < 20f && !SotfWoodTvMod.Instance.IsTvCurrentlyPlaying(tv.Key)) yield return null;
-                    yield return new WaitForSeconds(5f);
-                    RLog.Msg($"[P35] Video on {name} ({tv.Def.DisplayName}): started={started}, playing={SotfWoodTvMod.Instance.IsTvCurrentlyPlaying(tv.Key)}");
+                    yield return new WaitForSeconds(0.5f);
+                    if (!HasPicture()) CheckPrompt(name + " while loading", "Đang tải", errors);
+                    while (Time.realtimeSinceStartup - t0 < 60f && !HasPicture()) yield return null;
+                    float loadSec = Time.realtimeSinceStartup - t0;
+                    if (!HasPicture()) errors.Add($"No picture on {name} after {loadSec:F0} s");
+                    yield return new WaitForSeconds(12f);
+                    RLog.Msg($"[P35] Video on {name} ({tv.Def.DisplayName}): started={started}, picture={HasPicture()}, first picture after {loadSec:F1} s");
+                    CheckPrompt(name + " with picture", "Đang phát", errors);
                     ScreenCapture.CaptureScreenshot(Path.Combine(outDir, $"video_{name}.png"));
                     yield return new WaitForSeconds(0.5f);
                 }
@@ -382,6 +387,11 @@ public sealed class HarnessMod : SonsMod, IOnUpdateReceiver
         }
         return null;
     }
+
+    // IsTvCurrentlyPlaying is also true while downloading, so ask for a real uploaded frame
+    private static bool HasPicture()
+        => new[] { "_isPlaying", "_uploadedFirstFrame" }.All(f => (bool)typeof(SotfWoodTvMod)
+            .GetField(f, System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.GetValue(SotfWoodTvMod.Instance)!);
 
     private static TvWorldInstance? NearTv(Vector3 pos)
         => TvWorldManager.FindByRecipeAndPos(TvCatalog.TvCinemaId, pos, 0.6f) ?? TvWorldManager.FindByRecipeAndPos(TvCatalog.TvSmallId, pos, 0.6f) ?? TvWorldManager.FindByRecipeAndPos(TvCatalog.TvWallId, pos, 0.6f);

@@ -20,7 +20,7 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 
 ## 2. Hiện trạng thật (24/12/2026 đêm)
 
-> **Đã cài vào `Mods` (24/12/2026, 20:55), khớp SHA256:** `SotfCore` 0.2.0, `SotfWoodTv` 2.1.0, `SotfDecor` 0.3.0, `SotfHouseBlueprints` 0.4.0, `SotfChristmas` 0.3.1, `SotfVietHoa` 0.1.0. Đã thử chơi đơn, gồm một lượt đủ 6 mod (`suite_run8_6mods`). **Chưa thử co-op.** Bản cũ nằm ở `_backup/mods_truoc_24-12-2026/`; đừng dùng lại `SotfWoodTv` 2.0.0 trong đó vì nó làm game văng khi khởi động. Luật chơi chung ở [multiplayer.md](multiplayer.md). Bảng dưới mô tả các bản **trước lần cài này**.
+> **Đã cài vào `Mods` (24/12/2026, 20:55), khớp SHA256:** `SotfCore` 0.2.0, `SotfWoodTv` 2.1.1, `SotfDecor` 0.3.0, `SotfHouseBlueprints` 0.4.0, `SotfChristmas` 0.3.1, `SotfVietHoa` 0.1.0. Đã thử chơi đơn, gồm một lượt đủ 6 mod (`suite_run8_6mods`). **Chưa thử co-op.** Bản cũ nằm ở `_backup/mods_truoc_24-12-2026/`; đừng dùng lại `SotfWoodTv` 2.0.0 trong đó vì nó làm game văng khi khởi động. Luật chơi chung ở [multiplayer.md](multiplayer.md). Bảng dưới mô tả các bản **trước lần cài này**.
 
 | Thành phần | Bản | Trạng thái & kiểm chứng |
 |---|---|---|
@@ -38,7 +38,7 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 - Cả 6 mod `ready: true` từ 24/12/2026: anh đồng ý phát hành trước khi thử co-op 2 máy, với điều kiện ghi rõ "chưa thử". Mod mới vẫn theo luật ở AGENTS.md.
 
 ## 3. Việc tiếp theo (ưu tiên)
-1. **Phát một link YouTube thật trên TV blueprint** (mới thử file trong máy).
+1. ~~Phát một link YouTube thật trên TV blueprint~~: xong 24/12 (3 cỡ TV đều có hình).
 2. **Thử co-op 2 máy thật (Giai đoạn 0)** cùng bạn chơi, theo danh sách ở [multiplayer.md](multiplayer.md): `SotfCore` kiểm tra bản, `SotfWoodTv` gói tin game (sau đó mới gỡ `ntfy`/`RoomCipher`), `SotfDecor` tương tác chung, `SotfHouseBlueprints` xây chung.
 3. **Chơi thử 30 phút với `SotfVietHoa` v0.1.0** qua túi đồ, hội thoại, cài đặt, lệnh Kelvin để rà câu dịch dài/tràn khung → đạt thì bật `ready: true`.
 4. **Hướng mở rộng tiếp theo (tùy anh chọn):**

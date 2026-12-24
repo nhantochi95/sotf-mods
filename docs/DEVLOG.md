@@ -58,7 +58,7 @@ Ghi lại tiến trình xây dựng, kiểm thử và sửa lỗi theo từng m�
 ---
 
 ## Các mục còn mở (chưa thử thực tế)
-- Phát link YouTube thật trên TV blueprint (video từ file trong máy đã hiện đúng, xem mục Đêm).
+- ~~Phát link YouTube thật trên TV blueprint~~ (xong, xem cuối trang).
 - Thử **co-op 2 máy thật** (Giai đoạn 0): `SotfCore_Ver_v1`, `SotfWoodTv_Net_v1`, `SotfDecor_State_v2`, `SotfHouseBlueprints`.
 - Chơi thử **30 phút** với `SotfVietHoa` v0.1.0 qua túi đồ, hội thoại, cài đặt & bật/tắt nóng.
 - Tùy chọn điện mặt trời (`RequireSolarPower`) đặt cạnh tấm pin mặt trời trong game.
@@ -89,3 +89,6 @@ Bản: `SotfCore` 0.2.0, `SotfDecor` 0.3.0, `SotfWoodTv` 2.1.0, `SotfHouseBluepr
 - Học ý tưởng (không chép mã) từ `ChoqueCastroLD/sotf-mods-launcher`: đổi thư mục game, kiểm tra Visual C++, báo lần đầu mở game lâu, tự cập nhật.
 - Dọn Steam ID và đường dẫn máy khỏi repo; `run-game-test.ps1` tự chọn thư mục save của tài khoản dùng gần nhất.
 - **Phát hành công khai đầu tiên (`r20261224-211649`, 21:16):** launcher 1.2.0 và cả 6 mod, ghi rõ chưa thử co-op. Đã thử từ GitHub thật trên thư mục game giả: launcher 1.1.9 tự lên 1.2.0, hai mod cũ tự cập nhật, SHA-256 mọi file khớp. Vài phút đầu sau khi đăng, GitHub có lúc trả 404 cho `releases/latest`; đợi rồi thử lại, không phải lỗi launcher.
+- **Launcher 1.2.0 trên game thật (21:40):** cài lại 6 mod từ GitHub, mọi file khớp bản phát hành; `room.txt`, `UserData`, RedLoader không đổi; thêm `SotfWoodTv\bin` (yt-dlp, FFmpeg, Deno, tải khoảng 4 phút).
+- **Thử game sau đó, trên bản sao save:** `launcher_real_suite` PASS; `launcher_real_youtube2` có hình trên 3 cỡ TV, hình đầu tiên sau 11,6 giây, khung hình 11,08 ms khi phát. Lượt `launcher_real_youtube` PASS nhầm vì `IsTvCurrentlyPlaying` đúng cả khi đang tải; bài thử nay chờ khung hình thật.
+- **`SotfWoodTv` 2.1.1:** thanh `[E]` ghi "Đang tải" khi TV chưa có hình, trước đây ghi nhầm "Đang phát". Đã thử trong game (`v211`): đúng chữ ở cả hai lúc, 3 cỡ TV có hình.

@@ -278,7 +278,7 @@ public static class TvWorldManager
                 {
                     _lookedTv = tv;
                     bool isActive = SotfWoodTvMod.Instance?.IsTvCurrentlyPlaying(tv.Key) == true;
-                    string state = isActive ? "Đang phát" : "Sẵn sàng";
+                    string state = !isActive ? "Sẵn sàng" : SotfWoodTvMod.Instance.IsLoadingMedia ? "Đang tải" : "Đang phát";
                     int spk = CountNearbySpeakers(tv.Position);
                     string spkNote = spk > 0 ? $" · +{spk} loa ngoài" : "";
                     ShowHud($"<b>[E]</b> Điều khiển <b>{tv.Def.DisplayName}</b> ({state}{spkNote})");

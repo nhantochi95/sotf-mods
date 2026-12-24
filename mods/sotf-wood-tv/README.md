@@ -1,6 +1,6 @@
 # SotfWoodTv (Sons Of The Forest, RedLoader mod)
 
-Mod C# cho **Sons Of The Forest** (RedLoader 0.8.6), bản **v2.1.0** (phụ thuộc `SotfCore`; đã thử chơi đơn, chưa thử trên 2 máy; bản 2.0.0 làm game văng khi khởi động, đừng dùng, luật chơi chung ở [docs/multiplayer.md](../../docs/multiplayer.md)): 4 món TV & loa ngoài dựng bằng Blender ngay trong sách blueprint (**B → TV & RẠP**), phát YouTube / file video âm thanh 3D, nhiều TV trong thế giới (1 decoder chạy cùng lúc), danh sách phát chung, bỏ phiếu qua bài và đồng bộ co-op bằng gói tin game (có giữ kênh `ntfy` dự phòng).
+Mod C# cho **Sons Of The Forest** (RedLoader 0.8.6), bản **v2.1.1** (phụ thuộc `SotfCore`; đã thử chơi đơn, chưa thử trên 2 máy; bản 2.0.0 làm game văng khi khởi động, đừng dùng, luật chơi chung ở [docs/multiplayer.md](../../docs/multiplayer.md)): 4 món TV & loa ngoài dựng bằng Blender ngay trong sách blueprint (**B → TV & RẠP**), phát YouTube / file video âm thanh 3D, nhiều TV trong thế giới (1 decoder chạy cùng lúc), danh sách phát chung, bỏ phiếu qua bài và đồng bộ co-op bằng gói tin game (có giữ kênh `ntfy` dự phòng).
 
 - Kiến trúc và vận hành: [PROJECT_NOTES.md](PROJECT_NOTES.md)
 - Nhật ký phát triển: [DEVLOG.md](DEVLOG.md)

@@ -100,7 +100,7 @@ Bấm `Kiểm tra lại`, rồi `Sửa / cài lại` ở mod bị lỗi. Vẫn c
 
 <details><summary><b>Đã thử những gì?</b></summary><br>
 
-Cả 6 mod đã chạy cùng nhau khi chơi một mình, trên bản sao của save. Chưa thử: chơi chung hai máy, link YouTube thật trên TV tự xây, và chơi lâu với bản Việt hóa.
+Cả 6 mod đã chạy cùng nhau khi chơi một mình, trên bản sao của save, gồm cả phát link YouTube trên ba cỡ TV tự xây. Chưa thử: chơi chung hai máy và chơi lâu với bản Việt hóa.
 </details>
 
 ## Cho người làm mod

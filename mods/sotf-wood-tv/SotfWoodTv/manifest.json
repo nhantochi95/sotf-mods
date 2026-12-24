@@ -2,7 +2,7 @@
   "id": "SotfWoodTv",
   "name": "SotfWoodTv",
   "author": "HeroTCN",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Buildable TV blueprints in the Blueprint Book (Small Tabletop TV, Wall TV, Large Cinema Screen, External Speaker) with per-TV E control, shared playlist, vote-skip, and in-game co-op packet sync (plus ntfy fallback).",
   "gameVersion": "1.0.0",
   "loaderVersion": "0.8.6",

@@ -100,7 +100,7 @@ Press `Kiểm tra lại` (check again), then `Sửa / cài lại` (repair) on th
 
 <details><summary><b>What has been tested?</b></summary><br>
 
-All six mods were tested together in single player, on copies of saves. Not tested yet: co-op on two PCs, a real YouTube link on the buildable TVs, and long sessions with the translation.
+All six mods were tested together in single player, on copies of saves, including a YouTube link on all three buildable TVs. Not tested yet: co-op on two PCs and long sessions with the translation.
 </details>
 
 ## For developers

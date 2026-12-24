@@ -15,13 +15,13 @@ using SysMath = System.Math;
 namespace SotfWoodTv;
 
 /// <summary>
-/// Entry point for SotfWoodTv v2.1.0: 4 buildable TV & speaker blueprints (Book pages TV & RẠP),
+/// Entry point for SotfWoodTv v2.1.1: 4 buildable TV & speaker blueprints (Book pages TV & RẠP),
 /// multi-TV support with 1 active ffmpeg decoder, per-TV [E] control, shared playlist & vote-skip,
 /// host-authoritative game-packet co-op sync (with ntfy fallback), and legacy quick-spawn support.
 /// </summary>
 public class SotfWoodTvMod : SonsMod, IOnUpdateReceiver
 {
-    public const string Version = "2.1.0";
+    public const string Version = "2.1.1";
 
     private const double SyncToleranceMs = 1500.0;
     private const int MaxQueue = 50;
@@ -175,6 +175,8 @@ public class SotfWoodTvMod : SonsMod, IOnUpdateReceiver
 
     public bool IsTvCurrentlyPlaying(string tvKey)
         => (_isPlaying || _isLoading) && _activeBuiltTv != null && string.Equals(_activeBuiltTv.Key, tvKey, StringComparison.Ordinal);
+
+    internal bool IsLoadingMedia => _isLoading;
 
     internal void OnSelectBuiltTvFromWorld(TvWorldInstance tv)
     {
