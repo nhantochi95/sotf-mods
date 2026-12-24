@@ -43,6 +43,10 @@ The result is in `launcher/out/`. `SotfMods_goi.zip` holds the launcher together
 
 Built on [RedLoader](https://github.com/ToniMacaroni/RedLoader) by Toni Macaroni. The TV uses yt-dlp, FFmpeg and Deno, downloaded from their own sites when you install it. This is a fan project, not connected with Endnight Games.
 
+### License
+
+[MIT](LICENSE). `.agents/skills/sotf-mods` is a community guide with [its own MIT license](.agents/skills/sotf-mods/LICENSE). The game, its text and its images belong to Endnight Games.
+
 ---
 
 ## Tiếng Việt
@@ -87,5 +91,9 @@ Kết quả nằm trong `launcher/out/`. `SotfMods_goi.zip` gồm launcher và t
 ### Cho người làm mod
 
 Đọc [AGENTS.md](AGENTS.md), [docs/HANDOFF.md](docs/HANDOFF.md) và [docs/system-architecture.md](docs/system-architecture.md) trước khi sửa. Mã công thức và phím tắt ghi ở [docs/registry.md](docs/registry.md), việc tiếp theo ở [docs/project-roadmap.md](docs/project-roadmap.md).
+
+### Giấy phép
+
+[MIT](LICENSE): được dùng, sửa và chia sẻ lại, chỉ cần giữ dòng bản quyền. `.agents/skills/sotf-mods` là cẩm nang của cộng đồng, có [giấy phép MIT riêng](.agents/skills/sotf-mods/LICENSE). Game, chữ và hình ảnh trong game thuộc về Endnight Games.
 
 Đây là dự án của người hâm mộ, không liên quan tới Endnight Games.
