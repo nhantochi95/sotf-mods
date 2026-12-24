@@ -44,7 +44,7 @@ Mod RedLoader cho *Sons Of The Forest*: trọn bộ **14 món đồ trang trí N
 
 ## Chơi co-op (chưa thử với hai máy thật)
 - Cả hai máy cần cài cùng bản `SotfDecor` v0.3.0 (có kiểm tra phiên bản khi khách vào phòng). Mọi vị trí & tiến độ xây dùng `ScrewStructure` của game; trạng thái tương tác đồng bộ qua `DecorNetSync` (host quyết định và giữ khóa chống 2 người lấy trùng quà).
-- Vì chưa thử trên hai máy thật, mục trong `sotf-mod-launcher/mods.json` vẫn để `"ready": false`.
+- Đã phát hành ngày 24/12/2026 dù chưa thử trên hai máy thật.
 
 ## Kết quả kiểm chứng (24/12/2026)
 

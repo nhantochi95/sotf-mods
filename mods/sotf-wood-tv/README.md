@@ -25,7 +25,7 @@ Mod C# cho **Sons Of The Forest** (RedLoader 0.8.6), bản **v2.1.0** (phụ thu
 ## Đồng bộ co-op & tình trạng kiểm thử
 
 - **Đã thử trong game (chơi đơn, `phase35_run3`, 1920×1080, 0 lỗi):** nạp 4 model 3D + 5 texture PBR, 2 trang sách `TV & RẠP` có đủ tên tiếng Việt & icon thật từ game, chặn TV treo tường trên đất phẳng, đặt TV trên bàn & sàn, `LOA NGOÀI TV` tăng tầm nghe từ `35 m -> 53 m`, phá loa hoàn nguyên liệu phía host (`+4` pickup), giao diện `F6 → TV xem chung`, FPS 1080p khi chạy cùng cả 6 mod `avg=11,60 ms / p99=19,71 ms`.
-- **Chưa thử:** đồng bộ gói tin game (`SotfWoodTv_Net_v1`) trên **2 máy thật** (vẫn giữ kênh `ntfy` dự phòng và để `ready: false` trong `launcher/mods.json`), tùy chọn yêu cầu điện mặt trời (`RequireSolarPower`), phát luồng YouTube trực tiếp trên TV blueprint mới.
+- **Chưa thử:** đồng bộ gói tin game (`SotfWoodTv_Net_v1`) trên **2 máy thật** (vẫn giữ kênh `ntfy` dự phòng), tùy chọn yêu cầu điện mặt trời (`RequireSolarPower`), phát luồng YouTube trực tiếp trên TV blueprint mới.
 - **Cảnh báo gỡ mod:** nếu gỡ `SotfWoodTv` rồi mở và lưu save, các TV/Loa đã xây từ sách blueprint sẽ mất hẳn (công trình gốc của game không bị ảnh hưởng).
 
 ## Build

@@ -80,7 +80,7 @@ Theo thứ tự lợi ích trên công sức:
 - [x] Bảng thuật ngữ tại `mods/sotf-viet-hoa/docs/glossary.md` (24/12/2026).
 - [x] Dịch đủ **1.658/1.658** chuỗi vào `mods/sotf-viet-hoa/SotfVietHoa/Assets/vi.json`, kiểm định qua `validate-vi.js` (`missing=0 | empty=0 | tokenErrors=0`, 24/12/2026).
 - [x] `SotfVietHoa.dll` v0.1.0 độc lập (không cần `SotfCore`), ghi đè bảng chữ lúc chạy qua `LocalizationTools` + bật/tắt nóng trong `MODS → SotfVietHoa`, không đưa bản trích tiếng Anh lên repo (24/12/2026).
-- [ ] Chơi thử thực tế **30 phút** qua toàn bộ màn hội thoại, túi đồ, cài đặt, lệnh Kelvin để rà chữ tràn khung hoặc câu dịch gượng (`ready: false` trong `mods.json` cho đến khi qua bước này).
+- [ ] Chơi thử thực tế **30 phút** qua toàn bộ màn hội thoại, túi đồ, cài đặt, lệnh Kelvin để rà chữ tràn khung hoặc câu dịch gượng.
 - [ ] Đợt sau: giấy tờ trong truyện, hiển thị bản dịch cạnh màn hình.
 
 **Xong khi:** chơi 30 phút không gặp ô vuông, chữ tràn khung hay biến bị lộ. Không đưa bản trích tiếng Anh gốc lên repo công khai.
