@@ -1,10 +1,12 @@
 # Chơi chung, nhất là khi vào phòng của người khác
 
-Trạng thái: thiết kế và mã đã xong, **chưa thử trên hai máy thật**.
+Trạng thái: mới thử thật một phần đêm 24/12/2026 (vào phòng, đặt sàn và tầng). **Các bài bên dưới chưa làm đủ.**
 
 ## Lưu ý khi chơi
 - Chủ phòng và mọi khách cần cùng mod, cùng bản: `SotfCore`, `SotfDecor`, `SotfWoodTv`, `SotfHouseBlueprints`.
 - Chủ phòng chưa cài hoặc khác bản: đồ Noel và mod nhà tự khóa ở máy khách và báo lý do. TV không đặt mới được; video chỉ phát trên máy mình. Xem trạng thái ở F6, mục "Phím & Bản mod".
+- Có bản mới thì **cả phòng cùng cập nhật** trước khi chơi; chỉ một máy lên bản là máy khách bị khóa mod.
+- Tạm thời đừng ngồi lên xe trượt tuyết: có một lần khách bị đưa ra menu, chưa rõ nguyên nhân.
 - Người chưa cài mod không nên vào phòng có đồ của mod: game của họ có thể bị ngắt kết nối vì không biết món đó.
 - Tuyết, nhạc và Việt hóa chỉ nằm trên máy mình, dùng ở phòng nào cũng được.
 - Công trình, quà, đèn, chữ và TV lưu trong save của **chủ phòng**. Khách không giữ bản nào.

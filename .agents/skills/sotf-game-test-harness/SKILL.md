@@ -41,3 +41,11 @@ description: >-
   - `0xc00000fd` (`GameAssembly.dll`) = Stack Overflow (e.g. Harmony `Prefix` invoking a callback that re-enters the patched method).
   - `0xc0000005` (`GameAssembly.dll` / `coreclr.dll`) = Access violation / null native pointer.
   - `0x80000003` (`UnityPlayer.dll`) = Native breakpoint / OOM abort.
+
+## 5. Reports From Real Play
+- **A pass must prove the visible result.** A TV test passed with a black screen because it asked "is playing", not "is there a picture". Assert the state the player sees, and look at the screenshots.
+- **Test the wrong moves too:** unfinished floor, weapon in hand, clicking while the ghost is red, opening the tool twice. Aiming perfectly at a perfect floor hid every problem of 0.4.0.
+- After a change, compare the text output with the previous run line by line. A lost "blocked" message was the only sign of a regression.
+- **While the user's game runs:** do not launch, install or overwrite. Build with `-p:DisableCopyToGame=True`, prepare the harness, then ask them to close the game.
+- "Thrown out" is not always a crash. Same process and no Windows error event means a disconnect: ask for the **host's** `Player.log` and `Player-prev.log`, copied before the game is started again.
+- Player logs contain Steam IDs and IPs: keep them out of the repo and mask them when printing.

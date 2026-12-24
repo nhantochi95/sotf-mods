@@ -96,3 +96,12 @@ Bản: `SotfCore` 0.2.0, `SotfDecor` 0.3.0, `SotfWoodTv` 2.1.0, `SotfHouseBluepr
 - **`SotfHouseBlueprints` 0.4.1 (phát hành `r20261224-231433`):** từ lần chơi chung thật đầu tiên. Sàn đủ vật liệu nhưng vẫn là bản vẽ, nên không lên tầng được và mod báo sai lý do. Nay có hai chế độ (chuột giữa), nhận sàn theo vị trí thay vì tia chạm, báo còn thiếu gì, máy chủ phòng tự hoàn tất bản vẽ kẹt. Đã thử chơi đơn (`design`, `design2`); kẹt được giả lập bằng `SetAddedIngredients`. **Chưa rõ vì sao kẹt trong co-op, chưa thử hai máy.**
 - **Còn mở:** khách bị đưa ra menu ("Máy chủ đã đóng") lúc dùng xe trượt, sàn mất khi vào lại phòng. Máy khách không văng và không có lỗi mod; cần log của máy chủ phòng. Lưu và mở lại sàn dở khi chơi đơn không mất.
 - Sau khi đăng, launcher đang mở vẫn báo "mới nhất" khoảng 2–3 phút vì GitHub trả danh mục cũ; bấm "Kiểm tra lại" là được.
+
+---
+
+## 25/12/2026 — Sau lần chơi chung đầu tiên
+- **Hai máy cùng lên nhà gỗ 0.4.1 qua launcher.** Ảnh người chơi gửi: tầng mới đã đặt được lên sàn khi có hai người trong phòng. Chưa quan sát trực tiếp lúc sàn kẹt tự hoàn tất.
+- **"Không đặt được đồ trong nhà":** thảm Noel bị đỏ vì tầng trên còn là bản vẽ dở (thiếu 44 ván, 25 khúc gỗ), khung của nó chiếm cả phòng. Người chơi xác nhận hết vướng bản vẽ thì đặt được. Không sửa mã; thứ tự nên làm: sàn, đủ tầng, tường, rồi mới bày đồ.
+- **Bài học:** mod đoán ý qua tia ngắm và báo sai lý do làm người chơi bí; bài thử cũ chỉ ngắm chuẩn vào sàn hoàn hảo nên không lộ ra. Chỉ một máy lên bản mới thì máy khách bị khóa mod, nên phải phát hành rồi cả phòng cùng cập nhật.
+- **Skill:** thêm `sotf-house-designer`, `sotf-release`; bổ sung `sotf-custom-blueprint` (khung đỏ trong nhà, ghế xe trượt chưa thử) và `sotf-game-test-harness` (xử lý báo lỗi khi chơi thật).
+- **Còn mở:** xe trượt và sàn mất khi vào lại phòng, xem mục 3 của `HANDOFF.md`.

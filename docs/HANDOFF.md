@@ -1,6 +1,6 @@
 # Bàn giao cho AI tiếp theo
 
-Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà không cần đọc cuộc trò chuyện cũ. Đọc theo thứ tự: file này → [AGENTS.md](../AGENTS.md) → [DEVLOG.md](DEVLOG.md) → [project-roadmap.md](project-roadmap.md) → [system-architecture.md](system-architecture.md) → [registry.md](registry.md).
+Cập nhật ngày **25/12/2026**. Đủ để bắt đầu ngay mà không cần đọc cuộc trò chuyện cũ. Đọc theo thứ tự: file này → [AGENTS.md](../AGENTS.md) → [DEVLOG.md](DEVLOG.md) → [project-roadmap.md](project-roadmap.md) → [system-architecture.md](system-architecture.md) → [registry.md](registry.md).
 
 ## 1. Người dùng & quy tắc làm việc
 - Tiếng Việt, xưng "em", gọi "anh". Nói ngắn, dễ hiểu, nêu kết quả trước, luôn tách rõ **đã thử trong game** / **thử bằng script & build** / **chưa thử**.
@@ -18,13 +18,13 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 5. Thêm công cụ xây tự động hơn cho mod nhà (Giai đoạn 4). *(**tạm hoãn** theo ý anh ngày 24/12/2026)*
 6. Mod Việt hóa độc lập không sửa file gốc (`SotfVietHoa` v0.1.0). *(xong Giai đoạn 5 — kiểm chứng phông & bảng chữ, chờ chơi thử 30 phút)*
 
-## 2. Hiện trạng thật (24/12/2026 đêm)
+## 2. Hiện trạng thật (25/12/2026)
 
-> **Đã cài vào `Mods` (24/12/2026, 20:55), khớp SHA256:** `SotfCore` 0.2.0, `SotfWoodTv` 2.1.1, `SotfDecor` 0.3.0, `SotfHouseBlueprints` 0.4.0, `SotfChristmas` 0.3.1, `SotfVietHoa` 0.1.0. Đã thử chơi đơn, gồm một lượt đủ 6 mod (`suite_run8_6mods`). **Chưa thử co-op.** Bản cũ nằm ở `_backup/mods_truoc_24-12-2026/`; đừng dùng lại `SotfWoodTv` 2.0.0 trong đó vì nó làm game văng khi khởi động. Luật chơi chung ở [multiplayer.md](multiplayer.md). Bảng dưới mô tả các bản **trước lần cài này**.
+> **Đang cài trong `Mods` (cập nhật qua launcher 24/12/2026, 23:17), khớp bản phát hành `r20261224-231433`:** `SotfCore` 0.2.0, `SotfWoodTv` 2.1.1, `SotfDecor` 0.3.0, `SotfHouseBlueprints` 0.4.1, `SotfChristmas` 0.3.1, `SotfVietHoa` 0.1.0. Đã thử chơi đơn. **Co-op mới thử một phần:** vào phòng, đặt sàn và tầng được; còn hai lỗi mở ở mục 3. Bản cũ nằm ở `_backup/mods_truoc_24-12-2026/`; đừng dùng lại `SotfWoodTv` 2.0.0 trong đó vì nó làm game văng khi khởi động. Luật chơi chung ở [multiplayer.md](multiplayer.md). Bảng dưới mô tả các bản **trước lần cài này**.
 
 | Thành phần | Bản | Trạng thái & kiểm chứng |
 |---|---|---|
-| Repo `sotf-mod-suite` | — | Hợp nhất đủ 6 mod + launcher + 4 skill nội bộ/cộng đồng (`.agents/skills/sotf-mods`, `sotf-custom-blueprint`, `sotf-blender-asset`, `sotf-game-test-harness`), `GAME_LOCK.md` = `FREE`, `tools/run-game-test.ps1` dùng chung. Đã `git init`, `.gitignore` chặn sạch `room.txt` & file rác, đã đăng công khai tại `nhantochi95/sotf-mods`: đừng để Steam ID, email, đường dẫn máy hay mã phòng vào file nào |
+| Repo `sotf-mod-suite` | — | Hợp nhất đủ 6 mod + launcher + 6 skill (`.agents/skills/sotf-mods`, `sotf-house-designer`, `sotf-release`, `sotf-custom-blueprint`, `sotf-blender-asset`, `sotf-game-test-harness`), `GAME_LOCK.md` = `FREE`, `tools/run-game-test.ps1` dùng chung. Đã `git init`, `.gitignore` chặn sạch `room.txt` & file rác, đã đăng công khai tại `nhantochi95/sotf-mods`: đừng để Steam ID, email, đường dẫn máy hay mã phòng vào file nào |
 | Trong `Game\Mods\` trước lần cài này | — | Đã cài đủ **6 DLL** khớp SHA256 (0 harness, giữ nguyên `SotfWoodTv\room.txt`): `SotfCore` 0.1.0, `SotfWoodTv` 2.0.0, `SotfDecor` 0.2.1, `SotfChristmas` 0.3.0, `SotfHouseBlueprints` 0.3.0, `SotfVietHoa` 0.1.0. Có sẵn save demo tay `0999000010` (`DemoSotfDecor`) |
 | `SotfCore` | `0.1.0` | **Đã thử chơi đơn (`suite_run2` + `phase35_run3`):** bảng chung `F6` 5/5 tab thẳng hàng, vá input-lock SUI (`LockedAfter=False`), đổi phím nóng + báo trùng, vá `BoltConnection.PacketLost` NRE. **Chưa thử:** co-op 2 máy (`SotfCore_Ver_v1`) |
 | `SotfWoodTv` | `2.0.0` | **Đã thử chơi đơn (`phase35_run3` + test tay 19:18–19:27):** 4 mẫu 3D Blender + 5 texture PBR trên 2 trang sách `B → TV & RẠP` (`772010–772040`: `TV ĐỂ BÀN`, `TV TREO TƯỜNG`, `MÀN CHIẾU LỚN`, `LOA NGOÀI TV`), icon thật từ game, tên món đủ dấu, chặn TV treo tường trên đất phẳng, loa ngoài tăng tầm nghe `35 m → 53 m`, phá loa hoàn `+4` pickup, tab `F6` đẹp. **Mới vá (chưa thử lại trong game):** sửa thanh `[E]` trượt xuống mép dưới, đổi mặt màn hình sang mesh `+Z` chuẩn (chống đen hình khi phát YouTube), bỏ `FindObjectsOfType<PowerGenerator>()` theo timer, chặn client lưu `TvStateStore`, nạp lại tên sách khi đổi ngôn ngữ. **Chưa thử:** co-op 2 máy (`SotfWoodTv_Net_v1`), điện mặt trời (`RequireSolarPower`) |
@@ -39,9 +39,12 @@ Cập nhật ngày **24/12/2026 (đêm)**. Đủ để bắt đầu ngay mà kh�
 
 ## 3. Việc tiếp theo (ưu tiên)
 1. ~~Phát một link YouTube thật trên TV blueprint~~: xong 24/12 (3 cỡ TV đều có hình).
-2. **Thử co-op 2 máy thật (Giai đoạn 0)** cùng bạn chơi, theo danh sách ở [multiplayer.md](multiplayer.md): `SotfCore` kiểm tra bản, `SotfWoodTv` gói tin game (sau đó mới gỡ `ntfy`/`RoomCipher`), `SotfDecor` tương tác chung, `SotfHouseBlueprints` xây chung.
-3. **Chơi thử 30 phút với `SotfVietHoa` v0.1.0** qua túi đồ, hội thoại, cài đặt, lệnh Kelvin để rà câu dịch dài/tràn khung → đạt thì bật `ready: true`.
-4. **Hướng mở rộng tiếp theo (tùy anh chọn):**
+2. **Hai lỗi mở từ lần chơi chung đầu tiên (24/12):**
+   - Khách bị đưa ra menu ("Máy chủ đã đóng") lúc dùng xe trượt. Máy khách không văng, log không có lỗi mod. **Đang chờ** `Player.log` và `Player-prev.log` của máy chủ phòng. Việc tự làm được: thử ngồi thật lên xe trượt trên bản sao save (`TryAttachClonedSeatTrigger` trong `DecorBlueprints.cs`; ghế nằm bên trong khối va chạm của xe).
+   - Sàn mất khi vào lại phòng: nghi do phòng quay về lần lưu cũ, chưa chứng minh. Chơi đơn lưu và mở lại không mất.
+3. **Thử tiếp co-op 2 máy thật (Giai đoạn 0)** cùng bạn chơi, theo danh sách ở [multiplayer.md](multiplayer.md): `SotfCore` kiểm tra bản, `SotfWoodTv` gói tin game (sau đó mới gỡ `ntfy`/`RoomCipher`), `SotfDecor` tương tác chung, `SotfHouseBlueprints` xây chung.
+4. **Chơi thử 30 phút với `SotfVietHoa` v0.1.0** qua túi đồ, hội thoại, cài đặt, lệnh Kelvin để rà câu dịch dài/tràn khung → đạt thì bật `ready: true`.
+5. **Hướng mở rộng tiếp theo (tùy anh chọn):**
    - Pack trang trí mới (dùng đúng đường ống Blender + `CustomBlueprintManager` của `SotfDecor`): **Tết Việt Nam** (mai, đào, đèn lồng đỏ, câu đối, pháo hoa) hoặc nội thất / máy hát / khung ảnh.
    - *(Giai đoạn 4 — tường/cửa/mái & trạm nạp vật liệu tự động cho mod nhà: đang tạm hoãn theo ý anh.)*
 
@@ -84,6 +87,7 @@ Python có sẵn (cho Blender/ảnh sách): `%USERPROFILE%\.gemini\antigravity\p
   - Client co-op cũng serialize mọi `ICustomSaveable` vào save cá nhân → luôn trả rỗng ở `Save()` và `return;` ở `Load()` khi `BoltNetwork.isClient`.
   - Gói tin `SonsSdk.Networking.Packets` là UDP thô (giới hạn 2.400 B, không tự gửi lại, xả nhiều gói 1 frame dễ rớt 30%) → luôn retry hello có giới hạn (5 lần/2 giây), chia nhịp gửi qua coroutine và giữ bản vá `SdkPacketLostFix` trong `SotfCore`.
 - **Hiệu năng & Harness:** Không bao giờ gọi `FindObjectsOfType` trong `OnUpdate()` hoặc timer (`~135 ms/lần`). Trong harness test: sau `PauseMenu.Open()` phải dùng `WaitForSecondsRealtime` (vì singleplayer dừng `Time.timeScale = 0`); camera chụp riêng phải `CopyFrom(Camera.main)` + copy `HDAdditionalCameraData` để ảnh không bị đen.
+- **Mod nhà, phát hành:** bẫy riêng nằm ở skill `sotf-house-designer` và `sotf-release`.
 - **Bí mật & file ngoài git:** `room.txt` (`Mods\SotfWoodTv\room.txt`, `mods\sotf-wood-tv\packaging\room.txt`, `UserData\SotfWoodTv.cfg`) và bản trích tiếng Anh gốc `en_paired.json` (ở thư mục scratch ngoài repo) **tuyệt đối không** đưa vào repo, log hay gói công khai.
 
 ## 6. Khi xong một việc

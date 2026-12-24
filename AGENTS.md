@@ -27,7 +27,7 @@
 - Game bản 53951, Unity 2022.2.16f1 IL2CPP, RedLoader 0.8.6, .NET 6.
 - Game: `D:\SteamLibrary\steamapps\common\Sons Of The Forest`.
 - Tham chiếu SDK: đọc nhánh **`rewrite`** của [ToniMacaroni/RedLoader](https://github.com/ToniMacaroni/RedLoader/tree/rewrite). Nhánh `main` là mã cũ, thiếu `CustomBlueprintManager` và `Packets`.
-- Cẩm nang cộng đồng SOTF (MIT): `.agents/skills/sotf-mods/SKILL.md` (tra `INDEX.md`, cookbook API, IL2CPP, Bolt multiplayer, `TypeDump`, `scripts/live`). Khi trùng phạm vi, ưu tiên luật an toàn của `AGENTS.md` và các skill riêng của repo (`sotf-custom-blueprint`, `sotf-blender-asset`, `sotf-game-test-harness`).
+- Cẩm nang cộng đồng SOTF (MIT): `.agents/skills/sotf-mods/SKILL.md` (tra `INDEX.md`, cookbook API, IL2CPP, Bolt multiplayer, `TypeDump`, `scripts/live`). Khi trùng phạm vi, ưu tiên luật an toàn của `AGENTS.md` và các skill riêng của repo (`sotf-house-designer` cho mod nhà, `sotf-release` khi phát hành, `sotf-custom-blueprint`, `sotf-blender-asset`, `sotf-game-test-harness`).
 - Xem hàm có thật trong DLL: nạp `Mono.Cecil.dll` (ở `_Redloader\net6`) bằng `pwsh`, đọc `SonsSdk.dll` và `_Redloader\Game\*.dll`.
 - Build không chép vào game: `-p:DisableCopyToGame=True`.
 

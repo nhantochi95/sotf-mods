@@ -2,11 +2,11 @@
 
 Làm từ trên xuống. Mỗi giai đoạn giao được một thứ chơi được. Đánh dấu `[x]` khi đạt đủ điều kiện "xong", kèm ngày.
 
-**Đang ở:** Giai đoạn 1, 2, 3, 5 xong phần chơi đơn. Các bản sửa phần chơi chung (24/12/2026 đêm: `SotfCore` 0.2.0, `SotfDecor` 0.3.0, `SotfWoodTv` 2.1.0, `SotfHouseBlueprints` 0.4.0) **đã thử chơi đơn**, đã cài vào `Mods`. Tiếp theo: Giai đoạn 0 với hai máy theo [multiplayer.md](multiplayer.md). Giai đoạn 4 tạm hoãn.
+**Đang ở:** Giai đoạn 1, 2, 3, 5 xong phần chơi đơn. Các bản sửa phần chơi chung (24/12/2026 đêm: `SotfCore` 0.2.0, `SotfDecor` 0.3.0, `SotfWoodTv` 2.1.1, `SotfHouseBlueprints` 0.4.1) **đã thử chơi đơn**, đã phát hành và cài vào `Mods`. Đã chơi chung lần đầu: đặt sàn và tầng được, còn hai lỗi mở (xe trượt, mất sàn). Tiếp theo: làm nốt Giai đoạn 0 với hai máy theo [multiplayer.md](multiplayer.md). Giai đoạn 4 tạm hoãn.
 
 ## Giai đoạn 0: thử hai máy với những gì đã có
 Rủi ro lớn nhất của cả bộ là co-op chưa từng thử thật. Làm trước vì kết quả quyết định các giai đoạn sau.
-- [ ] Cài cả bộ mod bản mới nhất vào hai máy.
+- [ ] Cài cả bộ mod bản mới nhất vào hai máy. *(24/12/2026: hai máy đều có mod nhà 0.4.1; các mod khác chưa đối chiếu.)*
 - [ ] Nhà: một người đặt, cả hai bỏ gỗ, xây xong, lưu, mở lại. Người khách tự đặt được không?
 - [ ] Kelvin có tự bỏ gỗ vào bản vẽ nhà không? (*Drag Blueprints* nói là được.)
 - [ ] TV: phát, tua, tạm dừng, người vào sau.

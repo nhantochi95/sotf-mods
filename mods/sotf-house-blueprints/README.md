@@ -1,6 +1,6 @@
 # SotfHouseBlueprints (v0.4.1)
 
-> Bản 0.4.1 (đã thử chơi đơn, chưa thử trên 2 máy): chuột giữa đổi chế độ Kéo sàn / Lên tầng, báo rõ sàn còn thiếu gì, máy chủ phòng tự hoàn tất bản vẽ đủ vật liệu mà bị kẹt.
+> Bản 0.4.1 (đã thử chơi đơn; chơi chung 2 máy mới đặt được tầng, chưa thử đủ): chuột giữa đổi chế độ Kéo sàn / Lên tầng, báo rõ sàn còn thiếu gì, máy chủ phòng tự hoàn tất bản vẽ đủ vật liệu mà bị kẹt.
 >
 > Bản 0.4.0: tự khóa khi chủ phòng thiếu mod hoặc khác bản, dùng khung gợi ý chung. Đã thử chơi đơn, chưa thử trên 2 máy. Luật chơi chung: [docs/multiplayer.md](../../docs/multiplayer.md).
 
@@ -24,7 +24,7 @@ Mod RedLoader cho *Sons Of The Forest*: trợ lý thiết kế nhà gỗ. Kéo s
 | Sàn 5×4 | 34 | 100 |
 | Tầng 5×4 | 65 | 99 |
 
-Cầu thang nằm giữa nhà. Các tầng quay đầu so le trong hai ô cạnh nhau, nên cầu thang tầng trên không rơi vào lỗ của tầng dưới. Lỗ trên trần dài hai ô và không có dầm chắn ngang để đi khỏi cụng đầu (bản một ô đã thử: vướng dầm). Vì vậy sàn phải từ 3×2 ô, hình chữ nhật và lát đủ ô thì mới lên tầng được. Đặt tầng trước, dựng tường và để đồ sau: sàn đã có tường hoặc đồ vật thì bị coi là vướng.
+Cầu thang nằm giữa nhà. Các tầng quay đầu so le trong hai ô cạnh nhau, nên cầu thang tầng trên không rơi vào lỗ của tầng dưới. Lỗ trên trần dài hai ô và không có dầm chắn ngang để đi khỏi cụng đầu (bản một ô đã thử: vướng dầm). Vì vậy sàn phải từ 3×2 ô, hình chữ nhật và lát đủ ô thì mới lên tầng được. Đặt tầng trước, dựng tường và để đồ sau: sàn đã có tường hoặc đồ vật thì bị coi là vướng. Ngược lại, tầng còn dở chiếm cả khoảng trống tới trần, nên đồ đặt trong đó bị đỏ cho tới khi xây xong.
 
 Chưa có: tường, cửa, mái theo cỡ tùy ý. Hiện dựng tay như bình thường.
 
@@ -34,7 +34,9 @@ Chưa có: tường, cửa, mái theo cỡ tùy ý. Hiện dựng tay như bình
 - **Phần đã xây xong không bị ảnh hưởng khi gỡ mod**: nó chỉ gồm khúc gỗ, sàn, cầu thang, đuốc thường của game.
 - **Hãy xây xong hoặc hủy bản vẽ dở trước khi gỡ**: thiếu mod thì game bỏ qua bản vẽ đó, và chỉ cần lưu lại một lần là nó mất hẳn cùng vật liệu đã bỏ vào.
 
-## Chơi co-op (chưa thử với hai máy)
+## Chơi co-op (mới thử một phần, 24/12/2026)
+- Đã thấy trên hai máy: đặt sàn, bỏ gỗ, đặt tầng lên sàn. Chưa thử: xây xong hết tầng rồi lưu và mở lại, máy chủ riêng.
+- Chủ phòng nên lưu game ngay sau khi đặt hoặc bỏ gỗ.
 - Coi như **cả hai máy đều phải cài cùng bản mod**. Bản vẽ được đồng bộ bằng mã công thức, máy không có mod sẽ không biết mã đó.
 - Nối liên kết giữa các tầng và đặt bản vẽ đuốc do máy chủ phòng làm.
 
