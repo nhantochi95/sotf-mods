@@ -92,3 +92,4 @@ Bản: `SotfCore` 0.2.0, `SotfDecor` 0.3.0, `SotfWoodTv` 2.1.0, `SotfHouseBluepr
 - **Launcher 1.2.0 trên game thật (21:40):** cài lại 6 mod từ GitHub, mọi file khớp bản phát hành; `room.txt`, `UserData`, RedLoader không đổi; thêm `SotfWoodTv\bin` (yt-dlp, FFmpeg, Deno, tải khoảng 4 phút).
 - **Thử game sau đó, trên bản sao save:** `launcher_real_suite` PASS; `launcher_real_youtube2` có hình trên 3 cỡ TV, hình đầu tiên sau 11,6 giây, khung hình 11,08 ms khi phát. Lượt `launcher_real_youtube` PASS nhầm vì `IsTvCurrentlyPlaying` đúng cả khi đang tải; bài thử nay chờ khung hình thật.
 - **`SotfWoodTv` 2.1.1:** thanh `[E]` ghi "Đang tải" khi TV chưa có hình, trước đây ghi nhầm "Đang phát". Đã thử trong game (`v211`): đúng chữ ở cả hai lúc, 3 cỡ TV có hình.
+- **Phát hành `r20261224-215930`:** launcher trên game thật tự lên TV 2.1.1 trong 4 giây, file khớp. Link `releases/latest` của GitHub trả danh mục cũ khoảng 2 phút sau khi đăng: chờ rồi mới thử tự cập nhật.
