@@ -1,0 +1,4 @@
+{
+  "id": "HouseTestHarness", "name": "HouseTestHarness", "author": "HeroTCN", "version": "0.0.1",
+  "description": "Dev only test driver.", "gameVersion": "1.0.0", "loaderVersion": "0.8.6", "platform": "Client", "type": "Mod", "url": ""
+}

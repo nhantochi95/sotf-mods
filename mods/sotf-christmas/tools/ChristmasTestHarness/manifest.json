@@ -1,0 +1,1 @@
+{ "id": "ChristmasTestHarness", "name": "ChristmasTestHarness", "author": "HeroTCN", "version": "0.0.1", "description": "Dev only", "gameVersion": "1.0.0", "loaderVersion": "0.8.6", "platform": "Client", "type": "Mod", "dependencies": ["SotfChristmas"] }

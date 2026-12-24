@@ -1,0 +1,13 @@
+{
+  "id": "SotfVietHoa",
+  "name": "SotfVietHoa",
+  "author": "HeroTCN",
+  "version": "0.1.0",
+  "description": "Runtime Vietnamese localization for Sons Of The Forest (menus, items, blueprint book, HUD, Kelvin notepad, subtitles) with automatic Vietnamese TMP fallback font. Standalone, does not modify game files.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "priority": -50,
+  "url": ""
+}

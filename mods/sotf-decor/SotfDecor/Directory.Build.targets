@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <Target Name="CopyToGame" AfterTargets="Build" Condition="'$(DisableCopyToGame)' != 'True'">
+    <PropertyGroup>
+      <OutputAssemblyName>$(OutputPath)$(AssemblyName)</OutputAssemblyName>
+      <ManifestPath>$(OutputPath)manifest.json</ManifestPath>
+      <CanCopy Condition="Exists('$(GameDir)\Mods')">True</CanCopy>
+      <CanCopy Condition="!Exists('$(GameDir)\Mods')">False</CanCopy>
+    </PropertyGroup>
+    <MakeDir Directories="$(GameDir)\Mods\$(AssemblyName)" Condition="$(CanCopy)" />
+    <Copy SourceFiles="$(OutputAssemblyName).dll" DestinationFiles="$(GameDir)\Mods\$(AssemblyName).dll" Condition="$(CanCopy)" />
+    <Copy SourceFiles="$(OutputAssemblyName).pdb" DestinationFiles="$(GameDir)\Mods\$(AssemblyName).pdb" Condition="$(CanCopy) AND Exists('$(OutputAssemblyName).pdb')" />
+    <Copy SourceFiles="$(ManifestPath)" DestinationFiles="$(GameDir)\Mods\$(AssemblyName)\manifest.json" Condition="$(CanCopy) AND Exists('$(ManifestPath)')" />
+    <Message Text="Deployed $(AssemblyName) to $(GameDir)\Mods\" Importance="high" Condition="$(CanCopy)" />
+  </Target>
+</Project>

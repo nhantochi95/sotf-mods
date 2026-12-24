@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SotfCore</AssemblyName>
+    <RootNamespace>SotfCore</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <NoWarn>$(NoWarn);CS0618;CS8632;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\_Redloader\Game\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\_Redloader\net6\RedLoader.dll;$(GameDir)\_Redloader\net6\SonsSdk.dll;$(GameDir)\_Redloader\net6\0Harmony.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

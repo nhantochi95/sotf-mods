@@ -1,0 +1,91 @@
+{
+  "loader": {
+    "version": "0.8.6",
+    "url": "https://github.com/ToniMacaroni/RedLoader/releases/download/0.8.6/Redloader.zip",
+    "sha256": "1429BEE2FE6A5B1B82BB06A447762B09E9FAF077138966FBFE65C687123FD4EB"
+  },
+  "mods": [
+    {
+      "id": "SotfCore",
+      "ready": false,
+      "source": "../mods/sotf-core/SotfCore",
+      "name": "Phần lõi chung",
+      "description": "Bảng điều khiển F6 và phím tắt cho các mod khác.",
+      "notes": "Tự cài cùng các mod cần nó, bạn không phải cài riêng.",
+      "removeNote": "",
+      "requires": [],
+      "data": ["UserData/SotfCore.cfg"],
+      "keep": [],
+      "tools": []
+    },
+    {
+      "id": "SotfWoodTv",
+      "ready": false,
+      "source": "../mods/sotf-wood-tv/SotfWoodTv",
+      "name": "TV gỗ xem chung",
+      "description": "Xây TV, màn chiếu lớn và loa trong sách bản vẽ (B), rồi phát YouTube hoặc video. Nhìn vào TV bấm E để điều khiển, F7 để dán link.",
+      "notes": "Lần cài đầu tải thêm khoảng 180 MB. Chơi chung: cả phòng cài cùng bản.",
+      "removeNote": "Nếu gỡ SotfWoodTv rồi mở & lưu save, các TV/Loa đã xây từ sách blueprint sẽ mất hẳn (công trình gốc của game không bị ảnh hưởng).",
+      "requires": ["SotfCore"],
+      "data": ["UserData/SotfWoodTv.cfg"],
+      "keep": ["Mods/SotfWoodTv/room.txt"],
+      "tools": [
+        { "file": "Mods/SotfWoodTv/bin/yt-dlp.exe", "url": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe", "sumUrl": "https://github.com/yt-dlp/yt-dlp/releases/latest/download/SHA2-256SUMS", "sumName": "yt-dlp.exe", "entry": "", "updateArgs": "-U" },
+        { "file": "Mods/SotfWoodTv/bin/ffmpeg.exe", "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip", "sumUrl": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip.sha256", "sumName": "", "entry": "ffmpeg.exe", "updateArgs": "" },
+        { "file": "Mods/SotfWoodTv/bin/deno.exe", "url": "https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip", "sumUrl": "https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip.sha256sum", "sumName": "", "entry": "deno.exe", "updateArgs": "" }
+      ]
+    },
+    {
+      "id": "SotfHouseBlueprints",
+      "ready": false,
+      "source": "../mods/sotf-house-blueprints/SotfHouseBlueprints",
+      "name": "Nhà gỗ tự thiết kế",
+      "description": "Bấm F11 để kéo sàn cỡ tùy ý (tới 8×8 ô) và lên tầng có sẵn cầu thang. Bạn tự bỏ gỗ vào bản vẽ.",
+      "notes": "Chơi chung: cả phòng cài cùng bản.",
+      "removeNote": "Nhà đã xây xong vẫn còn vì dùng khối gỗ gốc của game. Hãy xây xong hoặc hủy bản vẽ dở trước khi gỡ hay tắt mod, nếu không sẽ mất vật liệu đã bỏ vào bản vẽ dở.",
+      "requires": ["SotfCore"],
+      "data": [],
+      "keep": [],
+      "tools": []
+    },
+    {
+      "id": "SotfChristmas",
+      "ready": false,
+      "source": "../mods/sotf-christmas/SotfChristmas",
+      "name": "Giáng Sinh: tuyết và nhạc",
+      "description": "Tuyết phủ, tuyết rơi và nhạc Giáng Sinh. Chỉnh trong F6 → Giáng Sinh.",
+      "notes": "Chỉ hiện trên máy bạn, không đổi save.",
+      "removeNote": "",
+      "requires": ["SotfCore"],
+      "data": ["UserData/SotfChristmas.cfg", "UserData/SotfChristmas"],
+      "keep": [],
+      "tools": []
+    },
+    {
+      "id": "SotfDecor",
+      "ready": false,
+      "source": "../mods/sotf-decor/SotfDecor",
+      "name": "Trang trí Noel",
+      "description": "14 món trong sách bản vẽ (B): cây thông, dây đèn, người tuyết, xe trượt tuyết, hộp quà, biển chữ tiếng Việt...",
+      "notes": "Chơi chung: cả phòng cài cùng bản.",
+      "removeNote": "Nếu gỡ mod rồi mở và lưu save, cả đồ trang trí đã xây xong lẫn bản vẽ dở sẽ mất hẳn và cài lại mod không tự khôi phục được. Save gốc và các công trình khác không bị hỏng.",
+      "requires": ["SotfCore"],
+      "data": [],
+      "keep": [],
+      "tools": []
+    },
+    {
+      "id": "SotfVietHoa",
+      "ready": false,
+      "source": "../mods/sotf-viet-hoa/SotfVietHoa",
+      "name": "Việt hóa",
+      "description": "Dịch menu, vật phẩm, sách bản vẽ và phụ đề sang tiếng Việt.",
+      "notes": "Dùng riêng được. Gỡ ra là game về lại tiếng Anh.",
+      "removeNote": "",
+      "requires": [],
+      "data": ["UserData/SotfVietHoa.cfg", "UserData/SotfVietHoa"],
+      "keep": [],
+      "tools": []
+    }
+  ]
+}

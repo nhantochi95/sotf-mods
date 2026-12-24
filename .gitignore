@@ -1,0 +1,28 @@
+# Secrets — NEVER commit
+**/room.txt
+*Friend_Pack*.zip
+*Update_v*.zip
+
+# Build & packaging outputs
+**/bin/
+**/obj/
+**/dist/
+**/out/
+**/ReleaseBuild/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.user
+*.csproj.user
+.vs/
+
+# Test runs, backups, downloaded external tools, caches
+**/_test_out/
+**/_backup/
+**/_test_backup/
+**/deps/
+**/__pycache__/
+*.pyc
+*.log
+*.bak

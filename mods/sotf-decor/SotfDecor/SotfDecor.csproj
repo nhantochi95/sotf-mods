@@ -1,0 +1,68 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SotfDecor</AssemblyName>
+    <RootNamespace>SotfDecor</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == ''">$(GameDir)\Mods\SotfCore.dll</SotfCoreDll>
+    <NoWarn>$(NoWarn);CS0618;CS8632;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\_Redloader\Game\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\_Redloader\net6\RedLoader.dll;$(GameDir)\_Redloader\net6\SonsSdk.dll;$(GameDir)\_Redloader\net6\0Harmony.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="SotfCore">
+      <HintPath>$(SotfCoreDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- Explicit 7 Blueprint Book Pages (1024x1024) -->
+    <EmbeddedResource Include="Assets\decor_book_page_1.png"><LogicalName>decor_book_page_1.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_2.png"><LogicalName>decor_book_page_2.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_3.png"><LogicalName>decor_book_page_3.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_4.png"><LogicalName>decor_book_page_4.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_5.png"><LogicalName>decor_book_page_5.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_6.png"><LogicalName>decor_book_page_6.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\decor_book_page_7.png"><LogicalName>decor_book_page_7.png</LogicalName></EmbeddedResource>
+
+    <!-- Explicit 14 Blender-Authored 3D Meshes (.sotfmesh.gz) -->
+    <EmbeddedResource Include="Assets\Meshes\small_tree.sotfmesh.gz"><LogicalName>small_tree.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\gift_box.sotfmesh.gz"><LogicalName>gift_box.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\large_tree.sotfmesh.gz"><LogicalName>large_tree.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\string_lights.sotfmesh.gz"><LogicalName>string_lights.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\wreath.sotfmesh.gz"><LogicalName>wreath.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\stocking.sotfmesh.gz"><LogicalName>stocking.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\snowman.sotfmesh.gz"><LogicalName>snowman.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\wooden_santa.sotfmesh.gz"><LogicalName>wooden_santa.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\wooden_reindeer.sotfmesh.gz"><LogicalName>wooden_reindeer.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\santa_sled.sotfmesh.gz"><LogicalName>santa_sled.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\lantern.sotfmesh.gz"><LogicalName>lantern.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\candle_trio.sotfmesh.gz"><LogicalName>candle_trio.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\greeting_sign.sotfmesh.gz"><LogicalName>greeting_sign.sotfmesh.gz</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Meshes\christmas_rug.sotfmesh.gz"><LogicalName>christmas_rug.sotfmesh.gz</LogicalName></EmbeddedResource>
+
+    <!-- Explicit 13 Procedural PBR Textures -->
+    <EmbeddedResource Include="Assets\Textures\tex_wood_bark.png"><LogicalName>tex_wood_bark.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_wood_carved.png"><LogicalName>tex_wood_carved.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_wood_plank.png"><LogicalName>tex_wood_plank.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_pine_needles.png"><LogicalName>tex_pine_needles.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_snow_frost.png"><LogicalName>tex_snow_frost.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_fabric_red_knit.png"><LogicalName>tex_fabric_red_knit.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_fabric_cream_knit.png"><LogicalName>tex_fabric_cream_knit.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_fabric_green_knit.png"><LogicalName>tex_fabric_green_knit.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_nordic_rug.png"><LogicalName>tex_nordic_rug.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_gold_metal.png"><LogicalName>tex_gold_metal.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_iron_forged.png"><LogicalName>tex_iron_forged.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_rope_hemp.png"><LogicalName>tex_rope_hemp.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Assets\Textures\tex_sign_wood.png"><LogicalName>tex_sign_wood.png</LogicalName></EmbeddedResource>
+
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

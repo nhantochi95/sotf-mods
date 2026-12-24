@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "DecorTestHarness",
+  "name": "DecorTestHarness",
+  "author": "HeroTCN",
+  "version": "0.1.0",
+  "description": "Dev-only automated game test harness for SotfDecor.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "url": ""
+}

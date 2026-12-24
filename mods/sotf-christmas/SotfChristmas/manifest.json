@@ -1,0 +1,13 @@
+{
+  "id": "SotfChristmas",
+  "name": "SotfChristmas",
+  "author": "HeroTCN",
+  "version": "0.3.1",
+  "description": "Christmas atmosphere: visual-only snow cover, falling snow, and optional quiet carols (controlled in the shared F6 SotfCore menu). Does not change season or save.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "dependencies": ["SotfCore"],
+  "url": ""
+}

@@ -1,0 +1,11 @@
+SotfWoodTv v{VERSION} - TV YouTube xem chung trong Sons Of The Forest
+=====================================================================
+1. TAT game.
+2. GIAI NEN toan bo file zip nay ra mot thu muc.
+3. Bam dup {BAT}
+4. Mo game tu Steam (lan dau cai RedLoader se nap 2-5 phut, dung tat).
+
+Ca hai may phai cung ban v{VERSION}: ban cu khong noi chuyen duoc voi ban nay.
+File room.txt ben trong la MA PHONG RIENG cua hai ban. Dung dang goi nay len mang.
+
+F6  = bang dieu khien    F7 = dan link YouTube & phat    F10 = xoa TV

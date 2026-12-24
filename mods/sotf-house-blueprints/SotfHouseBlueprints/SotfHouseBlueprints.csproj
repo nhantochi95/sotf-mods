@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == ''">$(GameDir)\Mods\SotfCore.dll</SotfCoreDll>
+    <NoWarn>$(NoWarn);CS0618;CS8632;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\_Redloader\Game\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\_Redloader\net6\RedLoader.dll;$(GameDir)\_Redloader\net6\SonsSdk.dll;$(GameDir)\_Redloader\net6\0Harmony.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="SotfCore">
+      <HintPath>$(SotfCoreDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <EmbeddedResource Include="Designs\*.json;Designs\*.gz" LogicalName="%(Filename)%(Extension)" />
+    <None Update="manifest.json"><CopyToOutputDirectory>Always</CopyToOutputDirectory></None>
+  </ItemGroup>
+</Project>

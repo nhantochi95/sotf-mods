@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SotfWoodTv</AssemblyName>
+    <RootNamespace>SotfWoodTv</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\$(Configuration)\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == '' AND Exists('..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll')">..\..\sotf-core\SotfCore\bin\Release\net6.0\SotfCore.dll</SotfCoreDll>
+    <SotfCoreDll Condition="'$(SotfCoreDll)' == ''">$(GameDir)\Mods\SotfCore.dll</SotfCoreDll>
+    <NoWarn>$(NoWarn);CS0618;CS8632;MSB3277</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameDir)\_Redloader\Game\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\_Redloader\net6\RedLoader.dll;$(GameDir)\_Redloader\net6\SonsSdk.dll;$(GameDir)\_Redloader\net6\0Harmony.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="SotfCore">
+      <HintPath>$(SotfCoreDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <EmbeddedResource Include="Assets\tv_book_page_1.png" LogicalName="tv_book_page_1.png" />
+    <EmbeddedResource Include="Assets\tv_book_page_2.png" LogicalName="tv_book_page_2.png" />
+    <EmbeddedResource Include="Assets\Meshes\tv_small.sotfmesh.gz" LogicalName="tv_small.sotfmesh.gz" />
+    <EmbeddedResource Include="Assets\Meshes\tv_wall.sotfmesh.gz" LogicalName="tv_wall.sotfmesh.gz" />
+    <EmbeddedResource Include="Assets\Meshes\tv_cinema.sotfmesh.gz" LogicalName="tv_cinema.sotfmesh.gz" />
+    <EmbeddedResource Include="Assets\Meshes\tv_speaker.sotfmesh.gz" LogicalName="tv_speaker.sotfmesh.gz" />
+    <EmbeddedResource Include="Assets\Textures\tex_tv_wood.png" LogicalName="tex_tv_wood.png" />
+    <EmbeddedResource Include="Assets\Textures\tex_tv_chassis.png" LogicalName="tex_tv_chassis.png" />
+    <EmbeddedResource Include="Assets\Textures\tex_tv_grille.png" LogicalName="tex_tv_grille.png" />
+    <EmbeddedResource Include="Assets\Textures\tex_tv_pcb.png" LogicalName="tex_tv_pcb.png" />
+    <EmbeddedResource Include="Assets\Textures\tex_tv_iron.png" LogicalName="tex_tv_iron.png" />
+  </ItemGroup>
+
+</Project>

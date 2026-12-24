@@ -1,0 +1,13 @@
+{
+  "id": "SotfDecor",
+  "name": "SotfDecor",
+  "author": "HeroTCN",
+  "version": "0.3.0",
+  "description": "14 buildable Christmas decorations in the Blueprint Book across 7 Vietnamese pages: trees with toggleable lights, 2-point string lights, wall wreath & stocking, snowman, wooden Santa & reindeer, sittable sled, lantern & candles, interactive gift box, editable Vietnamese sign, and Nordic rug.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "dependencies": ["SotfCore"],
+  "url": ""
+}

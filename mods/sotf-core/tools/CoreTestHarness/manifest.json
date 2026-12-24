@@ -1,0 +1,13 @@
+{
+  "id": "CoreTestHarness",
+  "name": "CoreTestHarness",
+  "author": "HeroTCN",
+  "version": "0.1.0",
+  "description": "Dev-only automated verification harness for SotfCore unified F6 hub, all 5 tabs, SUI input-lock check, and idle FPS.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "dependencies": ["SotfCore"],
+  "url": ""
+}

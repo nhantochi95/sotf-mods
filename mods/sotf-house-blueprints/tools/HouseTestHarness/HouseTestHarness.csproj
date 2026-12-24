@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Dev only: drives the game automatically for tests. Never ship this DLL. -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <NoWarn>$(NoWarn);CS0618;CS8632;MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\_Redloader\Game\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\_Redloader\net6\RedLoader.dll;$(GameDir)\_Redloader\net6\SonsSdk.dll;$(GameDir)\_Redloader\net6\0Harmony.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll;$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll" Private="false" />
+    <Compile Remove="DesignNoMod.cs" Condition="'$(NoMod)' != 'true'" />
+    <Compile Remove="Design.cs" Condition="'$(NoMod)' == 'true'" />
+    <Reference Condition="'$(NoMod)' != 'true'" Include="..\..\SotfHouseBlueprints\bin\Release\net6.0\SotfHouseBlueprints.dll" Private="false" />
+    <None Update="manifest.json"><CopyToOutputDirectory>Always</CopyToOutputDirectory></None>
+  </ItemGroup>
+</Project>

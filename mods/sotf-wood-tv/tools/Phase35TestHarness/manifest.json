@@ -1,0 +1,13 @@
+{
+  "id": "Phase35TestHarness",
+  "name": "Phase35TestHarness",
+  "author": "HeroTCN",
+  "version": "0.1.0",
+  "description": "Combined automated verification harness for Phase 3 (SotfWoodTv v2.0 blueprints + multi-TV + speakers + refund) and Phase 5 (SotfVietHoa Vietnamese font & localization).",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod",
+  "dependencies": ["SotfCore", "SotfWoodTv", "SotfVietHoa"],
+  "url": ""
+}

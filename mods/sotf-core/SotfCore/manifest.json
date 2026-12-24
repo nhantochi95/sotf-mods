@@ -1,0 +1,13 @@
+{
+  "id": "SotfCore",
+  "name": "SotfCore",
+  "author": "HeroTCN",
+  "version": "0.2.0",
+  "description": "Shared hub menu (F6), rebindable hotkey registry, co-op version-check networking, and UI/blueprint helpers for sotf-mod-suite.",
+  "gameVersion": "1.0.0",
+  "loaderVersion": "0.8.6",
+  "platform": "Universal",
+  "type": "Mod",
+  "priority": -100,
+  "url": ""
+}

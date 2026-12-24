@@ -1,0 +1,122 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ChristmasTestHarness</AssemblyName>
+    <RootNamespace>ChristmasTestHarness</RootNamespace>
+    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Sons Of The Forest</GameDir>
+    <NoWarn>$(NoWarn);CS0618;CS8632</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Il2CppInterop.Common">
+      <HintPath>$(GameDir)\_Redloader\net6\Il2CppInterop.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(GameDir)\_Redloader\net6\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>$(GameDir)\_Redloader\Game\Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RedLoader">
+      <HintPath>$(GameDir)\_Redloader\net6\RedLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SonsSdk">
+      <HintPath>$(GameDir)\_Redloader\net6\SonsSdk.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDir)\_Redloader\net6\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.UiElements">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.UiElements.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Endnight">
+      <HintPath>$(GameDir)\_Redloader\Game\Endnight.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FMOD.Unity">
+      <HintPath>$(GameDir)\_Redloader\Game\FMOD.Unity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>$(GameDir)\_Redloader\Game\Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Atmosphere">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.Atmosphere.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Environment">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.Environment.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Gameplay.GameSetup">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.Gameplay.GameSetup.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Save">
+      <HintPath>$(GameDir)\_Redloader\Game\Sons.Save.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(GameDir)\_Redloader\Game\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.HighDefinition.Runtime">
+      <HintPath>$(GameDir)\_Redloader\Game\Unity.RenderPipelines.HighDefinition.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>$(GameDir)\_Redloader\Game\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule"><HintPath>$(GameDir)\_Redloader\Game\UnityEngine.ScreenCaptureModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SotfChristmas"><HintPath>..\..\SotfChristmas\bin\Release\net6.0\SotfChristmas.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MicroSplatChanges"><HintPath>$(GameDir)\_Redloader\Game\MicroSplatChanges.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

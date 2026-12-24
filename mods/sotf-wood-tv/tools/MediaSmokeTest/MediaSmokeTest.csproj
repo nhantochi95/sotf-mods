@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\SotfWoodTv\MediaSource.cs" />
+    <Compile Include="..\..\SotfWoodTv\ToolProcess.cs" />
+    <Compile Include="..\..\SotfWoodTv\FrameDecoder.cs" />
+    <Compile Include="..\..\SotfWoodTv\MediaEngine.cs" />
+    <Compile Include="..\..\SotfWoodTv\RoomCipher.cs" />
+    <Compile Include="..\..\SotfWoodTv\TvSyncClient.cs" />
+  </ItemGroup>
+</Project>
